@@ -1,0 +1,16 @@
+# Tested on Google Colab (Python 3.13, Tesla T4 GPU)
+
+# Data and classical ML
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib>=3.8
+
+# Deep learning (DistilBERT)
+torch==2.14.1
+transformers==5.24.1
+datasets==5.0.1
+accelerate>=1.0
+
+# Only needed to run the notebook locally (Colab has it built in)
+jupyter
