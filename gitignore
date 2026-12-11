@@ -1,0 +1,29 @@
+# Raw NHTSA data (downloaded by the notebook)
+nhtsa_data/
+data/
+COMPLAINTS_RECEIVED_*
+*.zip
+
+# Files created when the notebook runs
+bert_predictions.csv
+forecast_data.json
+classifier.json
+distilbert_results/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoint-*/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
